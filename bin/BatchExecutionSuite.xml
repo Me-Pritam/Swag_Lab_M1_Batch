@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+    <test verbose="2" preserve-order="true" name="BatchExecution">
+        <classes>
+            <class name="testNGPackage.PerformingNegativeLogInUsingAssertions">
+                <methods>
+                    <include name="openBrowser"/>
+                    <include name="performLogIn"/>
+                </methods>
+            </class>
+            <class name="testNGPackage.PerformingSoftAssertion">
+                <methods>
+                    <include name="checkLogInPage"/>
+                    <include name="checkItemInSideMenuBar"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+</suite>

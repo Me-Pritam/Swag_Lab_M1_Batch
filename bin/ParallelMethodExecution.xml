@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite [
+        <!ELEMENT suite (test)*>
+        <!ATTLIST suite
+                name CDATA #REQUIRED
+                parallel CDATA #REQUIRED
+                thread-count CDATA #REQUIRED>
+        <!ELEMENT test (classes)*>
+        <!ATTLIST test
+                verbose CDATA #REQUIRED
+                preserve-order CDATA #REQUIRED
+                name CDATA #REQUIRED>
+        <!ELEMENT classes (class)*>
+        <!ELEMENT class (methods)*>
+        <!ATTLIST class
+                name CDATA #REQUIRED>
+        <!ELEMENT methods (include)*>
+        <!ELEMENT include (#PCDATA)>
+        <!ATTLIST include
+                name CDATA #REQUIRED>
+        ]>
+<suite name="All Test Suite" parallel="methods" thread-count="6">
+    <test verbose="2" preserve-order="true" name="Parallel_Execution">
+        <classes>
+            <class name="testNGPackage.ExecutingParallelLogInMethods">
+                <methods>
+                    <include name="validLogIn"/>
+                    <include name="lockedUserLogIn"/>
+                    <include name="problemUserLogIn"/>
+                    <include name="glitchUserLogIn"/>
+                    <include name="errorUserLogIn"/>
+                    <include name="visualUserLogIn"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>

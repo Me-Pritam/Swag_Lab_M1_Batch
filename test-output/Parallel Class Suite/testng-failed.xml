@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="2" parallel="classes" name="Failed suite [Parallel Class Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="2" parallel="classes" name="ParallelClass(failed)">
+    <classes>
+      <class name="testNGPackage.PurchaseTShirtParallelClass">
+        <methods>
+          <include name="performLogIn"/>
+          <include name="loadData"/>
+          <include name="checkLogInDone"/>
+        </methods>
+      </class> <!-- testNGPackage.PurchaseTShirtParallelClass -->
+      <class name="testNGPackage.PurchaseBagParallelClass">
+        <methods>
+          <include name="performLogIn"/>
+          <include name="loadData"/>
+          <include name="checkLogInDone"/>
+        </methods>
+      </class> <!-- testNGPackage.PurchaseBagParallelClass -->
+    </classes>
+  </test> <!-- ParallelClass(failed) -->
+</suite> <!-- Failed suite [Parallel Class Suite] -->

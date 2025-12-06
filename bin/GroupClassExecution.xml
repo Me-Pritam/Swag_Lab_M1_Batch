@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Group_Class_Execution_Suite">
+
+    <groups>
+        <run>
+            <include name="smoke"/>
+        </run>
+    </groups>
+
+    <test verbose="2" preserve-order="true" name="GroupClassExecution">
+        <classes>
+            <class name="testNGPackage.GroupClass1"/>
+            <class name="testNGPackage.GroupClass2"/>
+        </classes>
+    </test>
+</suite>

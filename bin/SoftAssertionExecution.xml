@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+    <test verbose="2" preserve-order="true" name="C:/Users/User/Desktop/Selenium_IntelliJ/Swag_Labs_Automation_M1/src/test/java/testNGPackage/PerformingSoftAssertion.java">
+        <classes>
+            <class name="testNGPackage.PerformingSoftAssertion">
+                <methods>
+                    <include name="checkLogInPage"/>
+                    <include name="checkItemInSideMenuBar"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+    <groups>
+        <run>
+            <include name="SystemGroup"/>
+        </run>
+    </groups>
+
+    <test verbose="2" preserve-order="true" name="GroupExecution">
+
+        <classes>
+            <class name="testNGPackage.DemoTestClass1"/>
+
+            <class name="testNGPackage.DemoTestClass2"/>
+
+        </classes>
+    </test>
+</suite>
